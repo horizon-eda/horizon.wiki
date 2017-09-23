@@ -13,6 +13,10 @@ Token types:
 * Argument start `[` and end `]` any token between these two will get appended to the last command's arguments
 
 # Generic Commands 
+## Zero-operand
+`get-parameter [ <parameter> ]`
+gets paramter and pushes it onto the stack
+
 ## One-operand
 
     Before the operation, the stack looks like this:
@@ -95,3 +99,18 @@ Valid shapes:
 `expand-polygon [ <parameter class> <x0> <y0> <x1> <y1> ... <xn> <yn> ]`
 Pops expansion.
 Expands the polyon specified by the coordinates in the argument by the dimension popped from the stack
+
+# Example program (from SMD rectangular padstack)
+    get-parameter [ pad_width ]
+    get-parameter [ pad_height ]
+    dupc dupc
+    set-shape [ pad rectangle ]
+    get-parameter [ solder_mask_expansion ]
+    2 *
+    +xy
+    set-shape [ mask rectangle ]
+    
+    get-parameter [ paste_mask_contraction ]
+    2 *
+    -xy
+    set-shape [ paste rectangle ] 
