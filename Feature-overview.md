@@ -1,15 +1,46 @@
 # Sane and simple part management
 
+
+
 # Easy part creation
+
+Simply add pins as they're listed in the datasheet:
+![part wizard](/carrotIndustries/horizon/wiki/images/part-wiz-pads.png)
+
+Horizon also ships with script templates for importing industry-standard formats like IBIS for saving you the tedious work of typing what's in the datasheet.
 
 # A schematic editor that knows what you're doing
 
+Schematics aren't just about lines and labels. Horizon's schematic editor knows about nets and asks you when merging them:
+![netmerge ](/carrotIndustries/horizon/wiki/images/net_merge.png)
+
+It also reorients texts accordingly, so you don't end up with hard-to-read reference designators:
+![netmerge ](/carrotIndustries/horizon/wiki/images/text-align.png)
+
+Buses aren't foreign to horizon either: \
+![buses](/carrotIndustries/horizon/wiki/images/buses.png)
+
 # Interactive router with online DRC
+
+By using the interactive router originally developed for KiCad, routing tracks becomes a breeze. Of course, it respects your design rules.
+![routing](/carrotIndustries/horizon/wiki/images/routing.png)
 
 # Powerful rules
 
+With powerful and flexible rules, horizon can check and adjust your design to meet its constraints:
+![rules](/carrotIndustries/horizon/wiki/images/rules.png)
+
+If something doesn't meet your rules, horizon exactly tells what's wrong in which place:
+![drc](/carrotIndustries/horizon/wiki/images/drc.png)
+
+
 # Industry-standard fabrication outputs
 
-When your design is ready for fabrication, simply export industry-standard RS-274X gerber and NC-Drill files.
-
+When your design is ready for fabrication, simply export industry-standard RS-274X gerber and NC-Drill files:
 ![fab out window](/carrotIndustries/horizon/wiki/images/fab-out.png)
+
+# There's much more
+* OpenGL-accelereated rendering
+* Unlimited undo/redo
+* Copy/paste, even between instances
+* Filled planes
