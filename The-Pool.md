@@ -6,6 +6,8 @@ Right now, the pool is organized using tags instead of a hierarchical system sin
 
 To keep the pool nice an clean, only add parts you can actually buy with their corresponding symbols, entities, etc. So don't add some part called 7805, instead add a MC7805BDTRKG manufactured by ON Semiconductor.
 
+Each of the items below is stored in a single json file in the respective directory. The exact location is irrelevant, as long the json file is stored in the correct directory. It's important for the files to end in ".json" to be picked up by the pool updater. To make searching for parts more convenient, the metadata of all json files is aggregated into a sqlite database. This is what the 'Update pool' button in the Pool Manager is for.
+
 # Structure of the pool
 ## Parts
 On top of pool's structure there is the part. To avoid redundancy, a part can inherit its definition from another part. This is intended to be used for groups of parts that only differ in some property like resistance or output voltage for fixed voltage regulators. Each part can be accompanied with parametric data to make it easier to search for. Right now, this feature is work in progress, as there's no UI to search for parts based on parametric data. A Part also contains the mapping of Entity pins to a Package pads.
