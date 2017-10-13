@@ -9,4 +9,7 @@
 # Powerful rules
 
 # Industry-standard fabrication outputs
-![fab out window](/images/fab-out.png)
+
+When your design is ready for fabrication, simply export industry-standard RS-274X gerber and NC-Drill files.
+
+![fab out window](/carrotIndustries/horizon/wiki/images/fab-out.png)
