@@ -1,0 +1,28 @@
+So you wanna give horizon a test drive? Great! Here's how.
+
+# Get horizon
+## Windows
+Grab the latest build from [[here|http://0x83.eu/horizon/]] and unzip it somewhere. Note that these are 64bit binaries.
+
+## Linux
+See [[Building horizon on Linux|Building horizon on Linux]] for instructions on how to build horizon on linux.
+
+# Get the pool
+Either clone [[horizon-pool|https://github.com/carrotIndustries/horizon-pool/]] somewhere or [[dowload the zipped pool|https://github.com/carrotIndustries/horizon-pool/archive/master.zip]]
+
+# Open the project manager
+Double-click horizon-prj-mgr.exe or launch horizon-prj-mgr. You should now see this window:
+
+![prj-mgr](/carrotIndustries/horizon/wiki/images/prj-mgr.png)
+
+Click the application icon in the top left corner and open the preferences dialog. Add the pool you just downloaded by pointing it to the pool.json in the pool's directory. When you're done the preferences dialog should look like this:
+
+![pool prefs](/carrotIndustries/horizon/wiki/images/pool-prefs.png)
+
+Now, hit "New..." to create a new project.
+
+# Schematic
+After having created your new project, open the schematic editor and place some parts and connect these.
+
+# Board
+After placing and connecting some parts in the schematic editor, click save in the schematic editor and open the board editor from the project manager. Place packages on the board using by typing "pp". To route tracks, type "x".
