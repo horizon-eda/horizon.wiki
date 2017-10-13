@@ -9,3 +9,4 @@
 # Powerful rules
 
 # Industry-standard fabrication outputs
+![fab out window](/images/fab-out.png)
