@@ -1,5 +1,9 @@
 # Sane and simple part management
 
+Easily manage parts, packages and symbols with the pool manager:
+![pool mgr](/carrotIndustries/horizon/wiki/images/pool-mgr.png)
+
+![part editor](/carrotIndustries/horizon/wiki/images/part-editor.png)
 
 
 # Easy part creation
@@ -7,7 +11,7 @@
 Simply add pins as they're listed in the datasheet:
 ![part wizard](/carrotIndustries/horizon/wiki/images/part-wiz-pads.png)
 
-Horizon also ships with script templates for importing industry-standard formats like IBIS for saving you the tedious work of typing what's in the datasheet.
+Horizon also ships with script templates for importing industry-standard formats like IBIS saving you the tedious work of typing what's in the datasheet.
 
 # A schematic editor that knows what you're doing
 
@@ -44,3 +48,4 @@ When your design is ready for fabrication, simply export industry-standard RS-27
 * Unlimited undo/redo
 * Copy/paste, even between instances
 * Filled planes
+* Arbitrary pad shapes
