@@ -4,3 +4,6 @@ The board editor keeps an internal copy of the netlist. To update the netlist, h
 
 # Planes
 For adding planes, first draw a polygon of the desired shape in a copper layer. Then use the "Add plane" tool to assign it a plane. Planes with lower priority will get filled first.
+
+# Vias
+Before placing a via, create a default rule for vias in the "Rules" window and assign it the desired padstack.
