@@ -1,5 +1,5 @@
 To launch the schematic editor click on "Top Schematic" in the project manager.
-Same as all other graphical editors, horizon's schematic editor is based on the "interactive manipulator". To place parts, either use the "place part" tool or the part browser in the project manager. The latter is much more convenient since it can be kept open permanently.
+Same as all other graphical editors, horizon's schematic editor is based on the "interactive manipulator". To place parts, either use the "place part" tool or the part browser in the project manager. The latter is much more convenient since it can be kept open permanently. Start drawing nets by hitting the 'n' key.
 
 # Nets and net segments
 Unlike some other schematic entry tools, horizon's actually knows about nets and isn't just about drawing lines that will eventually be transformed into nets when generating the netlist. A net may be represented by one or more net segment. A net segment is a set of net lines, junctions, pins, etc. all connected by net lines. Since the editor tracks which net segments belongs to which net, it provides feedback when an operation is about to merge two nets.
