@@ -1,0 +1,16 @@
+To launch the schematic editor click on "Top Schematic" in the project manager.
+Same as all other graphical editors, horizon's schematic editor is based on the "interactive manipulator". To place parts, either use the "place part" tool or the part browser in the project manager. The latter is much more convenient since it can be kept open permanently.
+
+# Nets and net segments
+Unlike some other schematic entry tools, horizon's actually knows about nets and isn't just about drawing lines that will eventually be transformed into nets when generating the netlist. A net may be represented by one or more net segment. A net segment is a set of net lines, junctions, pins, etc. all connected by net lines. Since the editor tracks which net segments belongs to which net, it provides feedback when an operation is about to merge two nets.
+
+So when you see a net in the property editor after selecting a net line, the net in the property editors is the "whole" net and not just the net segment. That's why renaming a net doesn't change connectivity. To connect the pins on a net segment to a different net, use the "Move net segment to other/new net" tool.
+
+A net label just displays the name of the net it is connected to and doens't set net names. To alert you about inconsistencies in the schematic that could result in unexpected connectivity, the schematic editor places warnings on the offending items.
+
+# Power symbols 
+Before placing a power symbol, you need to name the net you want to become a power net and set the "is power net" property to on. Then, use the "place power symbol", to place a power symbol for this net. Power symbols force their net on the connected net segment.
+
+# Buses
+To group related nets, use Buses. After creating a bus, add members to it. You can either assign existing nets or automatically name the newly created net by clicking on the arrow button next to it.
+
