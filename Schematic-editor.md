@@ -14,5 +14,5 @@ Before placing a power symbol, you need to name the net you want to become a pow
 # Buses
 To group related nets, use Buses. After creating a bus, add members to it. You can either assign existing nets or automatically name the newly created net by clicking on the arrow button next to it.
 
-#Screenshots
+# Screenshots
 ![imp sch](/carrotIndustries/horizon/wiki/images/imp-sch.png)
