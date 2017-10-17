@@ -2,7 +2,7 @@ So what's all this Pool stuff anyhow? Many EDA packages organize packages, symbo
 
 With horizon, there are no libraries. Instead all the non-project things (symbols, etc.) are put in one pool. Just like the "central library" approach common among the more enterprisey EDA packages. Although you can create your own pool, you are strongly encouraged to use the pool over at https://github.com/carrotIndustries/horizon-pool/. To add new parts to it, simply submit a merge request.
 
-Right now, the pool is organized using tags instead of a hierarchical system since these often lead to confusion over aspects whether to group parts by manufacturer or other attributes.
+Right now, the pool is organized using tags instead of a hierarchical system since these often lead to confusion over aspects like whether to group parts by manufacturer or other attributes.
 
 To keep the pool nice an clean, only add parts you can actually buy with their corresponding symbols, entities, etc. So don't add some part called 7805, instead add a MC7805BDTRKG manufactured by ON Semiconductor.
 
