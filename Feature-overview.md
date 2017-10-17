@@ -43,8 +43,14 @@ If something doesn't meet your rules, horizon exactly tells what's wrong in whic
 When your design is ready for fabrication, simply export industry-standard RS-274X gerber and NC-Drill files:
 ![fab out window](/carrotIndustries/horizon/wiki/images/fab-out.png)
 
+# 3D View
+
+Look at your board as if you were holding it in your hands. Using the explode slider, you can pull the layers apart.
+
+![3d](/carrotIndustries/horizon/wiki/images/3d.png)
+
 # There's much more
-* OpenGL-accelereated rendering
+* OpenGL-accelerated rendering
 * Unlimited undo/redo
 * Copy/paste, even between instances
 * Filled planes
