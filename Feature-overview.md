@@ -18,7 +18,10 @@ Horizon also ships with script templates for importing industry-standard formats
 Schematics aren't just about lines and labels. Horizon's schematic editor knows about nets and asks you when merging them:
 ![netmerge ](/carrotIndustries/horizon/wiki/images/net_merge.png)
 
-It also reorients texts accordingly, so you don't end up with hard-to-read reference designators:
+It places junctions where they should be: \
+![junction placmeent](/carrotIndustries/horizon/wiki/images/net.gif)
+
+It also reorients texts automatically, so you don't end up with hard-to-read reference designators:
 ![netmerge ](/carrotIndustries/horizon/wiki/images/text-align.png)
 
 Buses aren't foreign to horizon either: \
