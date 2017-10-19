@@ -13,7 +13,7 @@ On Ubuntu run:
 ```
 sudo apt install libyaml-cpp-dev libsqlite3-dev util-linux librsvg2-dev \
     libcairomm-1.0-dev libepoxy-dev libgtkmm-3.0-dev uuid-dev libboost-dev \
-    libzmq5 libzmq3-dev
+    libzmq5 libzmq3-dev libglm-dev
 ```
 
 The resulting binaries are self-contained and don't require any external data files like icons or so.
