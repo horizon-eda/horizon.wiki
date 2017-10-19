@@ -7,6 +7,7 @@ Building horizon on Linux is as simple as `make` after you've cloned this repo. 
 - sqlite
 - boost
 - zeromq
+- glm
 
 On Ubuntu run:
 ```
