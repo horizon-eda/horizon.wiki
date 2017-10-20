@@ -1,5 +1,5 @@
 The Pool Manager and Part Wizard help with managing things in the Pool like symbols, entities and parts.
-You're most likely to use the Pool Manager for creating new parts. Depending on what kind of part you want to create, several workflows are available:
+You're most likely to use the Pool Manager for creating new parts. To open the pool manager, launch `horizon-pool-mgr`(`.exe`). Depending on what kind of part you want to create, several workflows are available:
 
 # Inherting from an existing part
 When the part you're about to create already exisits in a different variant (different value or different temperature range) but is otherwise all identical, the new part should inherit from the existing part. To do so, select the desired base part in the "Parts" tab and click "Create Part from Part". After having specified the new part's location, you'll be shown the Part Editor. Uncheck the "inherit" option for the attributes you'd like to change and save the new part.
