@@ -12,3 +12,6 @@ To edit the things on screen, use the tools. Tools can be started in multiple wa
 
 After having started a tool, it receives all keyboard and mouse input. Look at the bar that appeared at the bottom of the canvas to see what pressing keys will to in this particular tool.
 
+# The Grid
+
+Holding down "Alt" will reduce the grid spacing by a factor of 10.
