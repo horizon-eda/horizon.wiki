@@ -6,7 +6,7 @@ Right now, the pool is organized using tags instead of a hierarchical system sin
 
 To keep the pool nice an clean, only add parts you can actually buy with their corresponding symbols, entities, etc. So don't add some part called 7805, instead add a MC7805BDTRKG manufactured by ON Semiconductor.
 
-Each of the items below is stored in a single json file in the respective directory, i.e. /symbols, /parts, etc. The exact location is irrelevant, as long the json file is stored in the correct directory. It's important for the files to end in ".json" to be picked up by the pool updater. To make searching for parts more convenient, the metadata of all json files is aggregated into a sqlite database. This is what the 'Update pool' button in the Pool Manager is for.
+Each of the items below is stored in a single json file in the respective directory, i.e. /symbols, /parts, etc. The exact location within this directory is irrelevant, as long the json file is stored in the correct directory. It's important for the files to end in ".json" to be picked up by the pool updater. To make searching for parts more convenient, the metadata of all json files is aggregated into a sqlite database. This is what the 'Update pool' button in the Pool Manager is for.
 
 # Structure of the pool
 See [here](https://github.com/carrotIndustries/horizon/blob/master/doc/pool.pdf) for a visual overview.
