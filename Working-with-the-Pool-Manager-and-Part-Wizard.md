@@ -35,3 +35,10 @@ Once you're done  filling in the pin names, click "Next" in the top left corner 
 For each gate, click on "Edit Symbol" for launching an interactive manipulator to create the symbol for that unit. Use the "Map pin" tool to place the pins in the symbol and "Draw line rectangle"/"Edit line rectangle" for drawing the symbols body. Don't forget to give the symbol a meaningful name and place the "$REFDES" and "$VALUE" texts.
 
 When you've drawn all the symbols an filled in all of the metadata, click "Finish" to finally insert the part into the pool.
+
+# Where to save things
+
+When creating new symbols, parts and the like the pool manager/part wizard will sooner or later ask you for a file name or a directory (in case of packages) to save the new part. Technically, the path you specify only needs to meet two requirements:
+* It needs to be in the correct top-level directory, i.e. every symbol has to be somewhere in /symbols and so on. Padstacks specific to a package must be placed in the package's padstack directory.
+* The file has to end in `.json`
+To get an idea of how this looks in practice, take a look at [the pool](https://github.com/carrotIndustries/horizon-pool/)
