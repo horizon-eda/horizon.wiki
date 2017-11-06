@@ -46,3 +46,7 @@ make -j 4
 You may adjust the number to the number of CPUs in your system to speed 
 up compilation. Expect 100% CPU load for several minutes. Due to debug 
 symbols the resulting executables are of considerable size.
+
+# Running
+
+You won't be able to double-click the resulting executables since all the required DLLs are in a directory unknown to windows. You'll have to launch them from the mingw shell using `./horizon-prj-mgr` for example.
