@@ -57,4 +57,5 @@ Look at your board as if you were holding it in your hands. Using the explode sl
 * Unlimited undo/redo
 * Copy/paste, even between instances
 * Filled planes
+* Differential pair routing
 * Arbitrary pad shapes
