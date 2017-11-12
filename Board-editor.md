@@ -9,7 +9,7 @@ For adding planes, first draw a polygon of the desired shape in a copper layer. 
 Before placing a via, create a default rule for vias in the "Rules" window and assign it the desired padstack.
 
 # Diffpairs
-To create a diffpair see [[here|Schematic Editor#diffpairs]]. Before routing a diffpair, create a diffpair rule specifying track width and gap.
+To create a diffpair see [[here|Schematic Editor#diffpairs]]. Before routing a diffpair, create a diffpair rule specifying track width and gap. To route a diffpair, use the "Route diff. pair" tool.
 
 # Screenshot
 ![imp-brd](/carrotIndustries/horizon/wiki/images/imp-brd.png)
