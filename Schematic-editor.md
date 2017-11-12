@@ -14,6 +14,9 @@ Before placing a power symbol, you need to name the net you want to become a pow
 # Buses
 To group related nets, use Buses. After creating a bus, add members to it. You can either assign existing nets or automatically name the newly created net by clicking on the arrow button next to it.
 
+# Diffpairs
+To create a differential pair, select the two nets you want to become a pair and run the "Set diff. pair" tool. You can also select one net and you'll be asked for the other net. To decouple the nets, use the "Clear diff. pair" tool.
+
 # To board
 To facilitate placing packages on the board, simply select the corresponding symbols and hit "To board". This will switch to the board editor and launch the "place package" tool with the packages for the selected symbols. Note that you may need to reload the netlist in the board editor before doing so to make the board editor pick up new components.
 
