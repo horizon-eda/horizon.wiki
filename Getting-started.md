@@ -11,7 +11,7 @@ See [[Building horizon on Linux|Building horizon on Linux]] for instructions on 
 Either clone [[horizon-pool|https://github.com/carrotIndustries/horizon-pool/]] somewhere or [[dowload the zipped pool|https://github.com/carrotIndustries/horizon-pool/archive/master.zip]]
 
 # Open the project manager
-Double-click `horizon-prj-mgr.exe` or launch `horizon-prj-mgr` from your shell. You should now see this window:
+Double-click `horizon-prj-mgr.exe` or launch `./horizon-prj-mgr` from your shell. You should now see this window:
 
 ![prj-mgr](/carrotIndustries/horizon/wiki/images/prj-mgr.png)
 
