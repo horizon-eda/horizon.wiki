@@ -1,5 +1,5 @@
 Building horizon on Linux is as simple as `make` after you've cloned this repo. Make sure you got these dependencies installed:
-- Gtkmm3
+- Gtkmm3 ≥ 3.20
 - cairomm-pdf
 - librsvg
 - util-linux
@@ -9,7 +9,7 @@ Building horizon on Linux is as simple as `make` after you've cloned this repo. 
 - zeromq
 - glm
 
-On Ubuntu run:
+On Ubuntu ≥17.04 run:
 ```
 sudo apt install libyaml-cpp-dev libsqlite3-dev util-linux librsvg2-dev \
     libcairomm-1.0-dev libepoxy-dev libgtkmm-3.0-dev uuid-dev libboost-dev \
