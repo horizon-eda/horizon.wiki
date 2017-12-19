@@ -8,6 +8,8 @@ Building horizon on Linux is as simple as `make` after you've cloned this repo. 
 - boost
 - zeromq
 - glm
+- libgit2
+- curl
 
 On Ubuntu ≥17.04 run:
 ```
