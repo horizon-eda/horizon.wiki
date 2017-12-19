@@ -23,7 +23,7 @@ Type/paste
 pacman -S mingw-w64-x86_64-gtkmm3 git base-devel \
 mingw-w64-x86_64-yaml-cpp mingw-w64-x86_64-boost \
 mingw-w64-x86_64-sqlite3  mingw-w64-x86_64-toolchain  \
-mingw-w64-x86_64-zeromq mingw-w64-x86_64-glm zip --needed
+mingw-w64-x86_64-zeromq mingw-w64-x86_64-glm zip mingw-w64-x86_64-libgit2 --needed
 ```
 
 When prompted, just hit return. Sit back and wait for it to install 
