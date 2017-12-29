@@ -9,7 +9,7 @@ So when you see a net in the property editor after selecting a net line, the net
 A net label just displays the name of the net it is connected to and doens't set net names. To alert you about inconsistencies in the schematic that could result in unexpected connectivity, the schematic editor places warnings on the offending items.
 
 # Power symbols 
-Before placing a power symbol, you need to name the net you want to become a power net and set the "is power net" property to on. Then, use the tool "place power symbol", to place a power symbol for this net. Power symbols force their net on the connected net segment. For now, all power symbols are draw as GND symbols, so only use the "is power net" property for the GND net. Create other supply nets as regular nets.
+The easiest way of creating a power net is using the "Manage Power Nets" Tool available from the hamburger menu. Then, use the tool "place power symbol", to place a power symbol for this net. Power symbols force their net on the connected net segment. You can select from three styles of Power symbols in the aforementioned tool. The Antenna and Dot symbols can be placed either pointing up or down. The GND symbol can only point downwards.
 
 # Buses
 To group related nets, use Buses. After creating a bus, add members to it. You can either assign existing nets or automatically name the newly created net by clicking on the arrow button next to it.
