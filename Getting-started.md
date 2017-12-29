@@ -12,7 +12,7 @@ See [[Building horizon on Linux|Building horizon on Linux]] for instructions on 
 If you're familiar with git, just clone clone [[horizon-pool|https://github.com/carrotIndustries/horizon-pool/]] somewhere and you're good to go. You're supposed to use git to keep your local copy up to date and submit new parts.
 
 ## Pool manager
-Don't know how to git? No problem! Double-click `horizon-pool-mgr.exe` or launch `./horizon-pool-mgr` from your shell and click on 'Download...' to download the pool. The default pool `carrotIndustries/horizon-pool` is the one you want to use. The pool manager will assist you in keeping your pool up-to-date, see the "Remote" tab. In upcoming releases the pool manager will be able to open pull requests on your behalf so you can contribute to the pool without any git knowledge.
+Don't know how to git? No problem! Double-click `horizon-pool-mgr.exe` or launch `./horizon-pool-mgr` from your shell and click on 'Download...' to download the pool. The default pool `carrotIndustries/horizon-pool` is the one you want to use. The pool manager will assist you in keeping your pool up-to-date, see the "Remote" tab. It will also assistt you by creating a fork, branches, commits and pull requests on your behalf so you can contribute to the pool without any git knowledge.
 
 # Open the project manager
 Double-click `horizon-prj-mgr.exe` or launch `./horizon-prj-mgr` from your shell. You should now see this window:
