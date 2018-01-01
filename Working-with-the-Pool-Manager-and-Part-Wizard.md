@@ -44,6 +44,10 @@ When creating new symbols, parts and the like the pool manager/part wizard will 
 
 To get an idea of how all this looks in practice, take a look at [the pool](https://github.com/carrotIndustries/horizon-pool/)
 
+# The Pool database
+
+The Pool keeps the metadata (filenames, UUIDs, names, etc.) in a SQLite database to facilitate searching. Normally, the pool manager rebuilds the database from scratch every time something has changed. However, if you externally manipulate/remove files, you'll have to click "Update Pool" for the database to include the changes you made.
+
 # Using the GitHub integration.
 For the GitHub integration to work, the pool has to be downloaded using the "Download..." button on the start Page of the pool manager. The pool manager will clone the global pool into the `.remote` directory in your local pool. If all goes right, you should never need to touch that directory. Two operations are available for keeping your local copy up-to-date and merging your parts into the global pool
 
