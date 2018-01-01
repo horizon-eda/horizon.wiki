@@ -49,4 +49,4 @@ symbols the resulting executables are of considerable size.
 
 # Running
 
-You won't be able to double-click the resulting executables since all the required DLLs are in a directory unknown to windows. You'll have to launch them from the mingw shell using `./horizon-prj-mgr` for example.
+You won't be able to double-click the resulting executables since all the required DLLs are in a directory unknown to windows. You'll have to launch them from the mingw shell using `./horizon-prj-mgr` for example. For the pool download to work, you'll have to copy the file `/mingw64/ssl/certs/ca-bundle.crt` to the directory the directory `horizon-pool-mgr.exe` resides in. 
