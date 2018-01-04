@@ -7,3 +7,5 @@ A padstack consists of these items:
 * Hole (optional)
 
 The preferred way of defining geometry in padstacks is to use shapes as these get translated to efficient primitives when exporting the board as a gerber file. To suit more than one package parameters can be applied to padstacks that alter their size. Parameters are also used to apply application-specific global parameters like solder mask expansion and paste mask contraction. To get an idea on how this works out in reality take a look at the global padstacks in the pool.
+
+To apply the parameters to the padstack's geometry each padstack is accompanied by a [[parameter program|Parameter programs]] that takes care of applying the parameters to the shapes.
