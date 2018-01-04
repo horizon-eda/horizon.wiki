@@ -18,4 +18,9 @@ sudo apt install libyaml-cpp-dev libsqlite3-dev util-linux librsvg2-dev \
     libzmq5 libzmq3-dev libglm-dev libgit2-dev libcurl4-gnutls-dev
 ```
 
+On Arch Linux:
+```
+sudo pacman -S yaml-cpp zeromq gtkmm3 cairomm librsvg sqlite3 libgit2 curl
+````
+
 The resulting binaries are self-contained and don't require any external data files like icons or so.
