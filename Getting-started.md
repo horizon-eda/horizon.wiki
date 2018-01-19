@@ -2,7 +2,7 @@ So you wanna give horizon a test drive? Great! Here's how.
 
 # Get horizon
 ## Windows
-Grab the latest build from [[here|http://0x83.eu/horizon/]] and unzip it somewhere. Note that these are 64bit binaries.
+Grab the latest build from [[AppVeyor CI|https://ci.appveyor.com/project/carrotIndustries/horizon/build/artifacts]] and unzip it somewhere. Note that these are 64bit binaries. In case a build is still running or someone broke the build, you can download past builds from [[here|https://ci.appveyor.com/project/carrotIndustries/horizon/history]] (click on artifacts to get the zip)
 
 ## Linux
 See [[Building horizon on Linux|Building horizon on Linux]] for instructions on how to build horizon on linux.
