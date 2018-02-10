@@ -20,7 +20,7 @@ sudo apt install libyaml-cpp-dev libsqlite3-dev util-linux librsvg2-dev \
 
 On Arch Linux:
 ```
-sudo pacman -S yaml-cpp zeromq gtkmm3 cairomm librsvg sqlite3 libgit2 curl opencascade boost
+sudo pacman -S yaml-cpp zeromq gtkmm3 cairomm librsvg sqlite3 libgit2 curl opencascade boost glm
 ````
 
 On Fedora 27:
