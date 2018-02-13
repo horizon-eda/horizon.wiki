@@ -23,11 +23,11 @@ On Arch Linux:
 sudo pacman -S yaml-cpp zeromq gtkmm3 cairomm librsvg sqlite3 libgit2 curl opencascade boost glm
 ````
 
-On Fedora 27:
+On Fedora 25/26/27:
 ```
-sudo dnf install git make gcc-7.2.1-2.fc27 gcc-c++-7.2.1-2.fc27 pkg-config cppzmq-devel OCE-devel\
-    gtkmm30-devel libgit2-devel libuuid-devel yaml-cpp-devel sqlite-devel librsvg2-devel\
-    cairomm-devel glm-devel boost-devel libcurl-devel
+sudo dnf install git make gcc gcc-c++ pkg-config cppzmq-devel OCE-devel\
+   gtkmm30-devel libgit2-devel libuuid-devel yaml-cpp-devel sqlite-devel librsvg2-devel\
+   cairomm-devel glm-devel boost-devel libcurl-devel
 ````
 
 The resulting binaries are self-contained and don't require any external data files like icons or so.
