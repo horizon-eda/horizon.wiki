@@ -28,11 +28,4 @@ The courtyard denotes the space needed by the part that mustn't be occupied by o
 
 Use the "Draw polygon rectangle" tool for drawing the initial courtyard is the rectangular hull around copper pads and package outline. Set its parameter class to "courtyard" using the property editor on the right side of the window.
 
-Open the "Parameters" Window and paste this code:
-
-     6.9mm 8.7mm
-     get-parameter [ courtyard_expansion ]
-     2 * +xy
-     set-polygon [ courtyard rectangle 0 0 ]
-
-Use the "Enter datum" tool to get the length of the horizontal and vertical edge and replace the first two dimensions in the parameter program with the dimensions you just measured. Now add the parameter "Courtyard expansion" and set it to a default value of 0.25mm.
+Open the "Parameters" Window and click on "Insert courtyard program". If all goes well, this should add the courtyard program and as the parameter "Courtyard expansion" set to 0.25mm. Finally, click "Apply" to run the newly created parameter program.
