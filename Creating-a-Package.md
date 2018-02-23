@@ -26,6 +26,6 @@ The silkscreen graphics purpose is to clarify a parts location and orientation d
 # Courtyard
 The courtyard denotes the space needed by the part that mustn't be occupied by other parts in order to leave enough room for assembly. Since the size of the courtyard needs to be adjusted depending on the users manufacturing requirements, it has to be set using a parameter program. At 0mm courtyard expansion the courtyard outline is the (rectangular) hull around copper pads and package outline. To create a rectangular courtyard outline that can be parametrized, do this:
 
-Use the "Draw polygon rectangle" tool for drawing the initial courtyard is the rectangular hull around copper pads and package outline. Set its parameter class to "courtyard" using the property editor on the right side of the window.
+Use the "Generate courtyard" tool to generate the initial courtyard at 0mm expansion. If that doesn't result in the desired polygon, use the "Draw polygon rectangle" tool for drawing the initial courtyard and set its parameter class to "courtyard" using the property editor on the right side of the window.
 
-Open the "Parameters" Window and click on "Insert courtyard program". If all goes well, this should add the courtyard program and as the parameter "Courtyard expansion" set to 0.25mm. Finally, click "Apply" to run the newly created parameter program.
+Open the "Parameters" Window and click on "Insert courtyard program". If all goes well, this should add the courtyard program and as the parameter "Courtyard expansion" set to 0.25mm.
