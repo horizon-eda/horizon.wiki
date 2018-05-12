@@ -10,6 +10,7 @@ Building horizon on Linux is as simple as `make` after you've cloned this repo. 
 - glm
 - libgit2
 - curl
+- opencascade / opencascade community edition
 
 On Ubuntu ≥17.04 run:
 ```
