@@ -11,6 +11,7 @@ Building horizon on Linux is as simple as `make` after you've cloned this repo. 
 - libgit2
 - curl
 - opencascade / opencascade community edition
+- zeromq with C++ bindings: https://github.com/zeromq/cppzmq
 
 On Ubuntu ≥17.04 run:
 ```
