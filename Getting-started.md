@@ -32,4 +32,4 @@ After having created your new project, open the schematic editor and place some 
 After placing and connecting some parts in the schematic editor, click save in the schematic editor and open the board editor from the project manager. Place packages on the board using by typing "pp". To route tracks, type "x". To bring new components from the schematic to the board, click save in the schematic editor followed by 'reload netlist' in the board editor.
 
 # Example project
-Instead of starting your own project, you can also download a [test project](https://github.com/carrotIndustries/horizon-test-project). To open it, point the project manager to the `pic32-eth.hprj` file. Make sure that you extract all the files contained in that repository.
+Instead of starting your own project, you can also download the [design files for an X-Band transmitter](https://github.com/carrotIndustries/x-band-tx). To open it, point the project manager to the `ddstx.hprj` file. Make sure that you extract all the files contained in that repository.
